@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <title>RECHERCHE DES OUVRAGES</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h1>RECHERCHE DES OUVRAGE</h1>
+    <form action="recherche.php" method="post">
+      <label>ISBN:</label><input type="text" name="isbn" /><br />
+      <label>Auteur:</label><input type="text" name="auteur" /><br />
+      <label> Editeur:</label><input type="text" name="editeur" /><br />
+      <label>Annee:</label><input type="number" name="annee" /><br />
+      <input type="submit" value="Rechercher" />
+    </form>
+    <ul>
+      <li><a href="ajouter.php">Ajouter</a></li>
+      <li><a href="supprimer.php">Supprimer</a></li>
+      <a href="index.html" class="btn cancel">Annuler</a>
+    </ul>
+  </body>
+</html>

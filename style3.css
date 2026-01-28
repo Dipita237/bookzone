@@ -1,0 +1,232 @@
+body {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f8f8;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+.header {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 15px 30px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo-placeholder {
+    width: 180px;
+    height: 70px;
+    background-color: #FFD700;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+    font-size: 1.2em;
+    font-weight: bold;
+    border-radius: 5px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.header-container {
+    max-width: 112rem;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+    display: flex;
+    align-items: center;
+    background: #fff;
+    box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+}
+
+.header-logo {
+    width: 80px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 0.5rem;
+    background: #f3f4f6;
+    transition: background 0.2s;
+}
+
+.header-logo:hover {
+    background: #e5e7eb;
+}
+
+.header-title {
+    margin-left: 1.5rem;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links p {
+    margin: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    background-color: #e0e0e0;
+    padding: 12px 20px;
+    border-radius: 6px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    font-weight: bold;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.nav-links a:hover {
+    background-color: #FFD700;
+    color: #222;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    margin-top: 40px;
+    margin-bottom: 40px;
+    width: 90%;
+    max-width: 700px;
+    text-align: center;
+}
+
+.main-container {
+    max-width: 112rem;
+    margin: 0 auto;
+    padding: 1.5rem 1rem;
+    flex-grow: 1;
+}
+
+.main-content {
+    background: #fff;
+    box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+}
+
+.main-nav {
+    margin-bottom: 1.5rem;
+}
+
+.main-nav-list {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.main-nav-link {
+    color: #ca8a04;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.main-nav-link:hover {
+    color: #854d0e;
+}
+
+h2 {
+    color: #FFD700;
+    margin-bottom: 20px;
+    font-size: 2em;
+    font-weight: 600;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+p strong {
+    color: #444;
+}
+
+.recap {
+    background-color: #f0f0f0;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 25px;
+    text-align: left;
+    line-height: 1.8;
+}
+
+.error-message {
+    color: #dc3545;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+.form-ouvrage>div {
+    margin-bottom: 1rem;
+}
+
+.form-ouvrage label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #374151;
+}
+
+.form-ouvrage input[type="text"],
+.form-ouvrage input[type="number"],
+.form-ouvrage textarea {
+    margin-top: 0.25rem;
+    display: block;
+    width: 100%;
+    border: 1px solid #d1d5db;
+    border-radius: 0.375rem;
+    box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    font-size: 0.875rem;
+    padding: 0.5rem;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-ouvrage input:focus,
+.form-ouvrage textarea:focus {
+    border-color: #ca8a04;
+    box-shadow: 0 0 0 2px #fde68a;
+}
+
+.form-ouvrage input[type="file"] {
+    margin-top: 0.25rem;
+    width: 100%;
+    font-size: 0.875rem;
+    color: #6b7280;
+}
+
+.form-ouvrage button {
+    display: inline-flex;
+    justify-content: center;
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #fff;
+    background: #ca8a04;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.form-ouvrage button:hover {
+    background: #854d0e;
+}

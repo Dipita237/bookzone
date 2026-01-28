@@ -1,0 +1,14 @@
+# Ignore uploaded book covers (user data)
+uploads/*
+!uploads/.gitkeep
+
+# Ignore database credentials (if you create a config file later)
+config.php
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
